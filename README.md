@@ -3,7 +3,7 @@
 
 <p align="center">
   📍 Cairo, Egypt · Open to Data Analyst roles in Egypt and Germany<br/>
-  🌍 Arabic (Native) · German (B2) · English (B1)
+  🌍 Arabic (Native) · German speakr · English (B1)
 </p>
 
 - 🔭 I'm currently working on **automated dashboards and data pipelines — Python scraping, SQL cleaning, and Power BI that refresh daily with zero manual work (EGX market dashboards, Egypt real-estate trackers)**
